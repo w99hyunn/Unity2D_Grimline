@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/00_Grimline/01_Scenes/Splash.unity
+    guid: 7536e14b0ee32c842bc37ebfee1aa126
+  - enabled: 1
+    path: Assets/00_Grimline/01_Scenes/Main.unity
+    guid: ed9e122b1927ef743a3600891660df59
+  - enabled: 1
+    path: Assets/00_Grimline/01_Scenes/Prologue.unity
+    guid: dba434736f4295e44ae45bff6ee1b0e5
+  - enabled: 1
+    path: Assets/00_Grimline/01_Scenes/Dungeon.unity
+    guid: dbadeafb9516fad4a9d0b29f3f10febb
+  - enabled: 1
+    path: Assets/00_Grimline/01_Scenes/System.unity
+    guid: faefaf5e3c5a45c41934b6d3c52a7af1
+  m_configObjects:
+    com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
+  m_UseUCBPForAssetBundles: 0

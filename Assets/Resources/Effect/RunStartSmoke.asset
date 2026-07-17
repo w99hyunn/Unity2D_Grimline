@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7d8e9f0a1b24c35d6e7f8091a2b3c4d, type: 3}
+  m_Name: RunStartSmoke
+  m_EditorClassIdentifier: 
+  cueEvent: 0
+  effect:
+    prefab: {fileID: 100000, guid: 1bf47ef8223a4c8d88db83a4a95c9a65, type: 3}
+    anchorId: run-smoke
+    sortingOrderOffset: 1
+    useFacingDirection: 1
+    cameraShakeStepCount: 0
+    soundClip: {fileID: 8300000, guid: 1647eb947beee974db2195a2631f9ebb, type: 3}

@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 27861073a04a47e183c42333e247645a, type: 3}
+  m_Name: HeroKnight2Enemy
+  m_EditorClassIdentifier: 
+  maxHealth: 4
+  moveSpeed: 2.5
+  detectRange: 7
+  stopDistance: 1
+  verticalStopDistance: 1.2
+  attackRange: 1.2
+  attackCooldown: 1.2
+  hurtDuration: 0.34
+  attackType: 0
+  attackDamage: 1
+  attackEffect:
+    prefab: {fileID: 100000, guid: 3f0157798d454aa2ad33d42b85213e84, type: 3}
+    anchorId: Attack
+    sortingOrderOffset: 1
+    useFacingDirection: 1
+    cameraShakeStepCount: 0
+    soundClip: {fileID: 8300000, guid: d22a5f77d58bb924b9bea8b714a173c3, type: 3}
+  projectilePrefab: {fileID: 0}
+  projectileSpeed: 6
+  projectileLifetime: 3

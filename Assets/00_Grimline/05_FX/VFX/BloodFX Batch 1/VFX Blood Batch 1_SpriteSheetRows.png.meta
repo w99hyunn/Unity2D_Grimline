@@ -1,0 +1,4414 @@
+fileFormatVersion: 2
+guid: 4c188d034835cdb41a25b03b35e23c5c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1959932105477534136
+    second: VFX Blood Batch 1_SpriteSheetRows_0
+  - first:
+      213: 5119526709265374232
+    second: VFX Blood Batch 1_SpriteSheetRows_1
+  - first:
+      213: 8024013715100249398
+    second: VFX Blood Batch 1_SpriteSheetRows_2
+  - first:
+      213: -2858789940646292134
+    second: VFX Blood Batch 1_SpriteSheetRows_3
+  - first:
+      213: 3881749180910782322
+    second: VFX Blood Batch 1_SpriteSheetRows_4
+  - first:
+      213: 6639431907126744004
+    second: VFX Blood Batch 1_SpriteSheetRows_5
+  - first:
+      213: -7695413467188266193
+    second: VFX Blood Batch 1_SpriteSheetRows_6
+  - first:
+      213: 5737800824159035854
+    second: VFX Blood Batch 1_SpriteSheetRows_7
+  - first:
+      213: 3985162959570956122
+    second: VFX Blood Batch 1_SpriteSheetRows_8
+  - first:
+      213: 3858102749642391034
+    second: VFX Blood Batch 1_SpriteSheetRows_9
+  - first:
+      213: 6156635863913725095
+    second: VFX Blood Batch 1_SpriteSheetRows_10
+  - first:
+      213: -6908787140113025975
+    second: VFX Blood Batch 1_SpriteSheetRows_11
+  - first:
+      213: -5401282094391123124
+    second: VFX Blood Batch 1_SpriteSheetRows_12
+  - first:
+      213: 4941617900347305555
+    second: VFX Blood Batch 1_SpriteSheetRows_13
+  - first:
+      213: 4788200493204098348
+    second: VFX Blood Batch 1_SpriteSheetRows_14
+  - first:
+      213: 4420132640698039878
+    second: VFX Blood Batch 1_SpriteSheetRows_15
+  - first:
+      213: 6089484330672872665
+    second: VFX Blood Batch 1_SpriteSheetRows_16
+  - first:
+      213: 5625362408356528157
+    second: VFX Blood Batch 1_SpriteSheetRows_17
+  - first:
+      213: -8927036600105585341
+    second: VFX Blood Batch 1_SpriteSheetRows_18
+  - first:
+      213: 1747240882929068662
+    second: VFX Blood Batch 1_SpriteSheetRows_19
+  - first:
+      213: 372489746111827956
+    second: VFX Blood Batch 1_SpriteSheetRows_20
+  - first:
+      213: -4806899947044061264
+    second: VFX Blood Batch 1_SpriteSheetRows_21
+  - first:
+      213: -5945654843935241223
+    second: VFX Blood Batch 1_SpriteSheetRows_22
+  - first:
+      213: 1460853884292713583
+    second: VFX Blood Batch 1_SpriteSheetRows_23
+  - first:
+      213: -2252888917169159377
+    second: VFX Blood Batch 1_SpriteSheetRows_24
+  - first:
+      213: -7027292464024631932
+    second: VFX Blood Batch 1_SpriteSheetRows_25
+  - first:
+      213: 344777183083030406
+    second: VFX Blood Batch 1_SpriteSheetRows_26
+  - first:
+      213: -2478473844887690578
+    second: VFX Blood Batch 1_SpriteSheetRows_27
+  - first:
+      213: -2135131802371577086
+    second: VFX Blood Batch 1_SpriteSheetRows_28
+  - first:
+      213: -1994602804751768889
+    second: VFX Blood Batch 1_SpriteSheetRows_29
+  - first:
+      213: 434590475233130204
+    second: VFX Blood Batch 1_SpriteSheetRows_30
+  - first:
+      213: -5158940702570354430
+    second: VFX Blood Batch 1_SpriteSheetRows_31
+  - first:
+      213: -6019165317776073056
+    second: VFX Blood Batch 1_SpriteSheetRows_32
+  - first:
+      213: -5698630515957254899
+    second: VFX Blood Batch 1_SpriteSheetRows_33
+  - first:
+      213: 7049087816227311548
+    second: VFX Blood Batch 1_SpriteSheetRows_34
+  - first:
+      213: -7285790387247314991
+    second: VFX Blood Batch 1_SpriteSheetRows_35
+  - first:
+      213: 6079625380562049607
+    second: VFX Blood Batch 1_SpriteSheetRows_36
+  - first:
+      213: -9069338806042036484
+    second: VFX Blood Batch 1_SpriteSheetRows_37
+  - first:
+      213: 1091897255564052221
+    second: VFX Blood Batch 1_SpriteSheetRows_38
+  - first:
+      213: -257553977612827988
+    second: VFX Blood Batch 1_SpriteSheetRows_39
+  - first:
+      213: -8900487094085221180
+    second: VFX Blood Batch 1_SpriteSheetRows_40
+  - first:
+      213: 8175056744404973115
+    second: VFX Blood Batch 1_SpriteSheetRows_41
+  - first:
+      213: 3461917942008904944
+    second: VFX Blood Batch 1_SpriteSheetRows_42
+  - first:
+      213: -1420398172637669971
+    second: VFX Blood Batch 1_SpriteSheetRows_43
+  - first:
+      213: 3480619495211795806
+    second: VFX Blood Batch 1_SpriteSheetRows_44
+  - first:
+      213: -6306438445712401117
+    second: VFX Blood Batch 1_SpriteSheetRows_45
+  - first:
+      213: -6212743717253766279
+    second: VFX Blood Batch 1_SpriteSheetRows_46
+  - first:
+      213: -4036136502260257185
+    second: VFX Blood Batch 1_SpriteSheetRows_47
+  - first:
+      213: 1574162425093623491
+    second: VFX Blood Batch 1_SpriteSheetRows_48
+  - first:
+      213: 8978433920964968448
+    second: VFX Blood Batch 1_SpriteSheetRows_49
+  - first:
+      213: 8934662342127837796
+    second: VFX Blood Batch 1_SpriteSheetRows_50
+  - first:
+      213: -3815753658840611711
+    second: VFX Blood Batch 1_SpriteSheetRows_51
+  - first:
+      213: -6854313268741481811
+    second: VFX Blood Batch 1_SpriteSheetRows_52
+  - first:
+      213: -7951597293893524483
+    second: VFX Blood Batch 1_SpriteSheetRows_53
+  - first:
+      213: 3102168667756761570
+    second: VFX Blood Batch 1_SpriteSheetRows_54
+  - first:
+      213: 2462069325387305942
+    second: VFX Blood Batch 1_SpriteSheetRows_55
+  - first:
+      213: -321559642197419974
+    second: VFX Blood Batch 1_SpriteSheetRows_56
+  - first:
+      213: 5253440431446349531
+    second: VFX Blood Batch 1_SpriteSheetRows_57
+  - first:
+      213: -7385698670762211103
+    second: VFX Blood Batch 1_SpriteSheetRows_58
+  - first:
+      213: 1159988344523806896
+    second: VFX Blood Batch 1_SpriteSheetRows_59
+  - first:
+      213: 1707286468519880689
+    second: VFX Blood Batch 1_SpriteSheetRows_60
+  - first:
+      213: 6713438530369780142
+    second: VFX Blood Batch 1_SpriteSheetRows_61
+  - first:
+      213: -295185419764241985
+    second: VFX Blood Batch 1_SpriteSheetRows_62
+  - first:
+      213: 4327586591310077545
+    second: VFX Blood Batch 1_SpriteSheetRows_63
+  - first:
+      213: 7122973003222919928
+    second: VFX Blood Batch 1_SpriteSheetRows_64
+  - first:
+      213: 7075960515415359394
+    second: VFX Blood Batch 1_SpriteSheetRows_65
+  - first:
+      213: -7985910789941950293
+    second: VFX Blood Batch 1_SpriteSheetRows_66
+  - first:
+      213: 3299624047862227122
+    second: VFX Blood Batch 1_SpriteSheetRows_67
+  - first:
+      213: -2207671464561229859
+    second: VFX Blood Batch 1_SpriteSheetRows_68
+  - first:
+      213: -1921457267962368374
+    second: VFX Blood Batch 1_SpriteSheetRows_69
+  - first:
+      213: -7630129550342789065
+    second: VFX Blood Batch 1_SpriteSheetRows_70
+  - first:
+      213: -2215358096267427268
+    second: VFX Blood Batch 1_SpriteSheetRows_71
+  - first:
+      213: 786646900367310229
+    second: VFX Blood Batch 1_SpriteSheetRows_72
+  - first:
+      213: 6291087223109571182
+    second: VFX Blood Batch 1_SpriteSheetRows_73
+  - first:
+      213: -4818533645288996109
+    second: VFX Blood Batch 1_SpriteSheetRows_74
+  - first:
+      213: 6417569302303534689
+    second: VFX Blood Batch 1_SpriteSheetRows_75
+  - first:
+      213: -2822246551078418181
+    second: VFX Blood Batch 1_SpriteSheetRows_76
+  - first:
+      213: -1602706238447776912
+    second: VFX Blood Batch 1_SpriteSheetRows_77
+  - first:
+      213: -6005474069546058232
+    second: VFX Blood Batch 1_SpriteSheetRows_78
+  - first:
+      213: -6661675689092195237
+    second: VFX Blood Batch 1_SpriteSheetRows_79
+  - first:
+      213: 41954101101611898
+    second: VFX Blood Batch 1_SpriteSheetRows_80
+  - first:
+      213: 8544759682262837720
+    second: VFX Blood Batch 1_SpriteSheetRows_81
+  - first:
+      213: 2473929445263560786
+    second: VFX Blood Batch 1_SpriteSheetRows_82
+  - first:
+      213: -8808189958531815785
+    second: VFX Blood Batch 1_SpriteSheetRows_83
+  - first:
+      213: -483294656263932213
+    second: VFX Blood Batch 1_SpriteSheetRows_84
+  - first:
+      213: -1635047036889697777
+    second: VFX Blood Batch 1_SpriteSheetRows_85
+  - first:
+      213: 7880811807910459914
+    second: VFX Blood Batch 1_SpriteSheetRows_86
+  - first:
+      213: 491287513427045418
+    second: VFX Blood Batch 1_SpriteSheetRows_87
+  - first:
+      213: 2319514338783076782
+    second: VFX Blood Batch 1_SpriteSheetRows_88
+  - first:
+      213: -5880569461995236966
+    second: VFX Blood Batch 1_SpriteSheetRows_89
+  - first:
+      213: 2342399077056822290
+    second: VFX Blood Batch 1_SpriteSheetRows_90
+  - first:
+      213: -6000114392513201347
+    second: VFX Blood Batch 1_SpriteSheetRows_91
+  - first:
+      213: 3823290642537707437
+    second: VFX Blood Batch 1_SpriteSheetRows_92
+  - first:
+      213: 4028144131570913906
+    second: VFX Blood Batch 1_SpriteSheetRows_93
+  - first:
+      213: -1590398809886349631
+    second: VFX Blood Batch 1_SpriteSheetRows_94
+  - first:
+      213: -8645666346684630982
+    second: VFX Blood Batch 1_SpriteSheetRows_95
+  - first:
+      213: -2805655322643421601
+    second: VFX Blood Batch 1_SpriteSheetRows_96
+  - first:
+      213: 221278633247681404
+    second: VFX Blood Batch 1_SpriteSheetRows_97
+  - first:
+      213: 3661756480342997566
+    second: VFX Blood Batch 1_SpriteSheetRows_98
+  - first:
+      213: 5661539877901272571
+    second: VFX Blood Batch 1_SpriteSheetRows_99
+  - first:
+      213: -7630919385753839887
+    second: VFX Blood Batch 1_SpriteSheetRows_100
+  - first:
+      213: -8010344705671210824
+    second: VFX Blood Batch 1_SpriteSheetRows_101
+  - first:
+      213: -7887442679291733367
+    second: VFX Blood Batch 1_SpriteSheetRows_102
+  - first:
+      213: 4066294170487846566
+    second: VFX Blood Batch 1_SpriteSheetRows_103
+  - first:
+      213: 5373230067932390127
+    second: VFX Blood Batch 1_SpriteSheetRows_104
+  - first:
+      213: -3426899141855526409
+    second: VFX Blood Batch 1_SpriteSheetRows_105
+  - first:
+      213: -4094471077440307792
+    second: VFX Blood Batch 1_SpriteSheetRows_106
+  - first:
+      213: -5761507842148224075
+    second: VFX Blood Batch 1_SpriteSheetRows_107
+  - first:
+      213: 5932584893240112987
+    second: VFX Blood Batch 1_SpriteSheetRows_108
+  - first:
+      213: -1204270127545957201
+    second: VFX Blood Batch 1_SpriteSheetRows_109
+  - first:
+      213: 8106884219318239467
+    second: VFX Blood Batch 1_SpriteSheetRows_110
+  - first:
+      213: 1951160092328518039
+    second: VFX Blood Batch 1_SpriteSheetRows_111
+  - first:
+      213: -1736979361444180620
+    second: VFX Blood Batch 1_SpriteSheetRows_112
+  - first:
+      213: 5946054569334365223
+    second: VFX Blood Batch 1_SpriteSheetRows_113
+  - first:
+      213: -2595356538053624799
+    second: VFX Blood Batch 1_SpriteSheetRows_114
+  - first:
+      213: 5569362093963666768
+    second: VFX Blood Batch 1_SpriteSheetRows_115
+  - first:
+      213: 2496324668959315083
+    second: VFX Blood Batch 1_SpriteSheetRows_116
+  - first:
+      213: 9205438821997512774
+    second: VFX Blood Batch 1_SpriteSheetRows_117
+  - first:
+      213: -4025481700158036197
+    second: VFX Blood Batch 1_SpriteSheetRows_118
+  - first:
+      213: -1747975565878186345
+    second: VFX Blood Batch 1_SpriteSheetRows_119
+  - first:
+      213: 3962632972765388995
+    second: VFX Blood Batch 1_SpriteSheetRows_120
+  - first:
+      213: 1540679051546913823
+    second: VFX Blood Batch 1_SpriteSheetRows_121
+  - first:
+      213: -2952995634267287516
+    second: VFX Blood Batch 1_SpriteSheetRows_122
+  - first:
+      213: 2513163384444985745
+    second: VFX Blood Batch 1_SpriteSheetRows_123
+  - first:
+      213: -3527894686156602124
+    second: VFX Blood Batch 1_SpriteSheetRows_124
+  - first:
+      213: 865904098662162945
+    second: VFX Blood Batch 1_SpriteSheetRows_125
+  - first:
+      213: 970300105702832382
+    second: VFX Blood Batch 1_SpriteSheetRows_126
+  - first:
+      213: 5813428954502149096
+    second: VFX Blood Batch 1_SpriteSheetRows_127
+  - first:
+      213: 8645808286332331595
+    second: VFX Blood Batch 1_SpriteSheetRows_128
+  - first:
+      213: 2694653041449392653
+    second: VFX Blood Batch 1_SpriteSheetRows_129
+  - first:
+      213: 6382625344063058413
+    second: VFX Blood Batch 1_SpriteSheetRows_130
+  - first:
+      213: 617416150702051109
+    second: VFX Blood Batch 1_SpriteSheetRows_131
+  - first:
+      213: 1464140351241342590
+    second: VFX Blood Batch 1_SpriteSheetRows_132
+  - first:
+      213: 3354622497156180550
+    second: VFX Blood Batch 1_SpriteSheetRows_133
+  - first:
+      213: 2841048583132639621
+    second: VFX Blood Batch 1_SpriteSheetRows_134
+  - first:
+      213: -8293439754733492993
+    second: VFX Blood Batch 1_SpriteSheetRows_135
+  - first:
+      213: 8978117596640588820
+    second: VFX Blood Batch 1_SpriteSheetRows_136
+  - first:
+      213: 7471838240077815791
+    second: VFX Blood Batch 1_SpriteSheetRows_137
+  - first:
+      213: 7120119092030618926
+    second: VFX Blood Batch 1_SpriteSheetRows_138
+  - first:
+      213: 1037302563709798224
+    second: VFX Blood Batch 1_SpriteSheetRows_139
+  - first:
+      213: 1806989126211327043
+    second: VFX Blood Batch 1_SpriteSheetRows_140
+  - first:
+      213: -7022145431754908368
+    second: VFX Blood Batch 1_SpriteSheetRows_141
+  - first:
+      213: -8776108128540947312
+    second: VFX Blood Batch 1_SpriteSheetRows_142
+  - first:
+      213: 1004662453041072863
+    second: VFX Blood Batch 1_SpriteSheetRows_143
+  - first:
+      213: -412657255919266972
+    second: VFX Blood Batch 1_SpriteSheetRows_144
+  - first:
+      213: 4489953634200546779
+    second: VFX Blood Batch 1_SpriteSheetRows_145
+  - first:
+      213: 5430677555247573490
+    second: VFX Blood Batch 1_SpriteSheetRows_146
+  - first:
+      213: -361355704879296839
+    second: VFX Blood Batch 1_SpriteSheetRows_147
+  - first:
+      213: 8762800407640291594
+    second: VFX Blood Batch 1_SpriteSheetRows_148
+  - first:
+      213: 8618352490673532681
+    second: VFX Blood Batch 1_SpriteSheetRows_149
+  - first:
+      213: -4606905622122404737
+    second: VFX Blood Batch 1_SpriteSheetRows_150
+  - first:
+      213: -7037798313459085720
+    second: VFX Blood Batch 1_SpriteSheetRows_151
+  - first:
+      213: 5036890401077597696
+    second: VFX Blood Batch 1_SpriteSheetRows_152
+  - first:
+      213: -6733701152104650082
+    second: VFX Blood Batch 1_SpriteSheetRows_153
+  - first:
+      213: 397112789408358687
+    second: VFX Blood Batch 1_SpriteSheetRows_154
+  - first:
+      213: -6791122602352524831
+    second: VFX Blood Batch 1_SpriteSheetRows_155
+  - first:
+      213: -3093351031238371048
+    second: VFX Blood Batch 1_SpriteSheetRows_156
+  - first:
+      213: -3216169603169179071
+    second: VFX Blood Batch 1_SpriteSheetRows_157
+  - first:
+      213: -433347910369844423
+    second: VFX Blood Batch 1_SpriteSheetRows_158
+  - first:
+      213: -5191312561671797106
+    second: VFX Blood Batch 1_SpriteSheetRows_159
+  - first:
+      213: 1720323802219618599
+    second: VFX Blood Batch 1_SpriteSheetRows_160
+  - first:
+      213: 1569674623543941095
+    second: VFX Blood Batch 1_SpriteSheetRows_161
+  - first:
+      213: 254346312737364878
+    second: VFX Blood Batch 1_SpriteSheetRows_162
+  - first:
+      213: 6954893035811710447
+    second: VFX Blood Batch 1_SpriteSheetRows_163
+  - first:
+      213: 9210843166581831686
+    second: VFX Blood Batch 1_SpriteSheetRows_164
+  - first:
+      213: -8934625461033564206
+    second: VFX Blood Batch 1_SpriteSheetRows_165
+  - first:
+      213: 717341158988200886
+    second: VFX Blood Batch 1_SpriteSheetRows_166
+  - first:
+      213: -7617299240101424260
+    second: VFX Blood Batch 1_SpriteSheetRows_167
+  - first:
+      213: 8757620127267603666
+    second: VFX Blood Batch 1_SpriteSheetRows_168
+  - first:
+      213: -614077749390986993
+    second: VFX Blood Batch 1_SpriteSheetRows_169
+  - first:
+      213: 5750381812585786543
+    second: VFX Blood Batch 1_SpriteSheetRows_170
+  - first:
+      213: 3959962412583861093
+    second: VFX Blood Batch 1_SpriteSheetRows_171
+  - first:
+      213: -6074884540471522949
+    second: VFX Blood Batch 1_SpriteSheetRows_172
+  - first:
+      213: -3464094255746990870
+    second: VFX Blood Batch 1_SpriteSheetRows_173
+  - first:
+      213: -8824315269629886799
+    second: VFX Blood Batch 1_SpriteSheetRows_174
+  - first:
+      213: 4197081721821386644
+    second: VFX Blood Batch 1_SpriteSheetRows_175
+  - first:
+      213: 1153570491653394870
+    second: VFX Blood Batch 1_SpriteSheetRows_176
+  - first:
+      213: -1839852154506819961
+    second: VFX Blood Batch 1_SpriteSheetRows_177
+  - first:
+      213: 2302815667182047788
+    second: VFX Blood Batch 1_SpriteSheetRows_178
+  - first:
+      213: -2847039781867558410
+    second: VFX Blood Batch 1_SpriteSheetRows_179
+  - first:
+      213: 3579251138595128605
+    second: VFX Blood Batch 1_SpriteSheetRows_180
+  - first:
+      213: -6414277241180463162
+    second: VFX Blood Batch 1_SpriteSheetRows_181
+  - first:
+      213: -2049859463745100191
+    second: VFX Blood Batch 1_SpriteSheetRows_182
+  - first:
+      213: -3908432805401398618
+    second: VFX Blood Batch 1_SpriteSheetRows_183
+  - first:
+      213: 2131270289988674669
+    second: VFX Blood Batch 1_SpriteSheetRows_184
+  - first:
+      213: 2800376423552093243
+    second: VFX Blood Batch 1_SpriteSheetRows_185
+  - first:
+      213: -4474468382242005697
+    second: VFX Blood Batch 1_SpriteSheetRows_186
+  - first:
+      213: -8858742017353666633
+    second: VFX Blood Batch 1_SpriteSheetRows_187
+  - first:
+      213: 5438071909478475012
+    second: VFX Blood Batch 1_SpriteSheetRows_188
+  - first:
+      213: -6075553409165203472
+    second: VFX Blood Batch 1_SpriteSheetRows_189
+  - first:
+      213: -3618641748428503549
+    second: VFX Blood Batch 1_SpriteSheetRows_190
+  - first:
+      213: 4562946782292226305
+    second: VFX Blood Batch 1_SpriteSheetRows_191
+  - first:
+      213: 2271781657910391079
+    second: VFX Blood Batch 1_SpriteSheetRows_192
+  - first:
+      213: 3792924241053078431
+    second: VFX Blood Batch 1_SpriteSheetRows_193
+  - first:
+      213: -1997977254273699545
+    second: VFX Blood Batch 1_SpriteSheetRows_194
+  - first:
+      213: -4499641435044925641
+    second: VFX Blood Batch 1_SpriteSheetRows_195
+  - first:
+      213: -1027036559895457869
+    second: VFX Blood Batch 1_SpriteSheetRows_196
+  - first:
+      213: 883675349261339899
+    second: VFX Blood Batch 1_SpriteSheetRows_197
+  - first:
+      213: -2333894046710678734
+    second: VFX Blood Batch 1_SpriteSheetRows_198
+  - first:
+      213: -1958979879734960002
+    second: VFX Blood Batch 1_SpriteSheetRows_199
+  - first:
+      213: 1163691506653112697
+    second: VFX Blood Batch 1_SpriteSheetRows_200
+  - first:
+      213: 5196336470942537736
+    second: VFX Blood Batch 1_SpriteSheetRows_201
+  - first:
+      213: -8749903120479982278
+    second: VFX Blood Batch 1_SpriteSheetRows_202
+  - first:
+      213: 7517089167992553981
+    second: VFX Blood Batch 1_SpriteSheetRows_203
+  - first:
+      213: -1247616288308941843
+    second: VFX Blood Batch 1_SpriteSheetRows_204
+  - first:
+      213: -7233752686960766042
+    second: VFX Blood Batch 1_SpriteSheetRows_205
+  - first:
+      213: 5480563064886941052
+    second: VFX Blood Batch 1_SpriteSheetRows_206
+  - first:
+      213: -6072494058817170828
+    second: VFX Blood Batch 1_SpriteSheetRows_207
+  - first:
+      213: -5168723641069145923
+    second: VFX Blood Batch 1_SpriteSheetRows_208
+  - first:
+      213: -1954210126461086974
+    second: VFX Blood Batch 1_SpriteSheetRows_209
+  - first:
+      213: 7023785196165493780
+    second: VFX Blood Batch 1_SpriteSheetRows_210
+  - first:
+      213: -694987813937039266
+    second: VFX Blood Batch 1_SpriteSheetRows_211
+  - first:
+      213: 4389355358813460308
+    second: VFX Blood Batch 1_SpriteSheetRows_212
+  - first:
+      213: -2128214787666639311
+    second: VFX Blood Batch 1_SpriteSheetRows_213
+  - first:
+      213: 3713307956484993213
+    second: VFX Blood Batch 1_SpriteSheetRows_214
+  - first:
+      213: 6076280567601803071
+    second: VFX Blood Batch 1_SpriteSheetRows_215
+  - first:
+      213: 8456020097594277596
+    second: VFX Blood Batch 1_SpriteSheetRows_216
+  - first:
+      213: 7718396129119908211
+    second: VFX Blood Batch 1_SpriteSheetRows_217
+  - first:
+      213: -4144437506582213078
+    second: VFX Blood Batch 1_SpriteSheetRows_218
+  - first:
+      213: -1376882571041023780
+    second: VFX Blood Batch 1_SpriteSheetRows_219
+  - first:
+      213: -3016987155690016519
+    second: VFX Blood Batch 1_SpriteSheetRows_220
+  - first:
+      213: 6723052096846609183
+    second: VFX Blood Batch 1_SpriteSheetRows_221
+  - first:
+      213: -4778001600881710455
+    second: VFX Blood Batch 1_SpriteSheetRows_222
+  - first:
+      213: 8007337600380040430
+    second: VFX Blood Batch 1_SpriteSheetRows_223
+  - first:
+      213: -5184825148266424033
+    second: VFX Blood Batch 1_SpriteSheetRows_224
+  - first:
+      213: 437271079080648819
+    second: VFX Blood Batch 1_SpriteSheetRows_225
+  - first:
+      213: -5593388124212886362
+    second: VFX Blood Batch 1_SpriteSheetRows_226
+  - first:
+      213: -1110843522529208293
+    second: VFX Blood Batch 1_SpriteSheetRows_227
+  - first:
+      213: 3132210197501042655
+    second: VFX Blood Batch 1_SpriteSheetRows_228
+  - first:
+      213: 6773345067646262166
+    second: VFX Blood Batch 1_SpriteSheetRows_229
+  - first:
+      213: 4444240916480849605
+    second: VFX Blood Batch 1_SpriteSheetRows_230
+  - first:
+      213: -364969635275667597
+    second: VFX Blood Batch 1_SpriteSheetRows_231
+  - first:
+      213: 6905695433873142106
+    second: VFX Blood Batch 1_SpriteSheetRows_232
+  - first:
+      213: 3029689247895743208
+    second: VFX Blood Batch 1_SpriteSheetRows_233
+  - first:
+      213: -7393266711922257544
+    second: VFX Blood Batch 1_SpriteSheetRows_234
+  - first:
+      213: 8502687498353026530
+    second: VFX Blood Batch 1_SpriteSheetRows_235
+  - first:
+      213: -1663438910724504419
+    second: VFX Blood Batch 1_SpriteSheetRows_236
+  - first:
+      213: -738619034204994122
+    second: VFX Blood Batch 1_SpriteSheetRows_237
+  - first:
+      213: -6260662703753849162
+    second: VFX Blood Batch 1_SpriteSheetRows_238
+  - first:
+      213: -4997160991491574480
+    second: VFX Blood Batch 1_SpriteSheetRows_239
+  - first:
+      213: -7613308485065356626
+    second: VFX Blood Batch 1_SpriteSheetRows_240
+  - first:
+      213: -5503195587668027396
+    second: VFX Blood Batch 1_SpriteSheetRows_241
+  - first:
+      213: 6232503642806509689
+    second: VFX Blood Batch 1_SpriteSheetRows_242
+  - first:
+      213: 4492873577456713400
+    second: VFX Blood Batch 1_SpriteSheetRows_243
+  - first:
+      213: 392307126183537321
+    second: VFX Blood Batch 1_SpriteSheetRows_244
+  - first:
+      213: 7697117108574066311
+    second: VFX Blood Batch 1_SpriteSheetRows_245
+  - first:
+      213: 8231206357687460565
+    second: VFX Blood Batch 1_SpriteSheetRows_246
+  - first:
+      213: 1697307564525538381
+    second: VFX Blood Batch 1_SpriteSheetRows_247
+  - first:
+      213: 4468512275574997755
+    second: VFX Blood Batch 1_SpriteSheetRows_248
+  - first:
+      213: 119626915365490758
+    second: VFX Blood Batch 1_SpriteSheetRows_249
+  - first:
+      213: -7128583556671071652
+    second: VFX Blood Batch 1_SpriteSheetRows_250
+  - first:
+      213: 6476330552738961205
+    second: VFX Blood Batch 1_SpriteSheetRows_251
+  - first:
+      213: 7510028132733920484
+    second: BloodFX_01_00
+  - first:
+      213: 6209293487644709670
+    second: BloodFX_01_01
+  - first:
+      213: -7993068005921923645
+    second: BloodFX_01_02
+  - first:
+      213: -3350734412473384932
+    second: BloodFX_01_03
+  - first:
+      213: 8071060331775986045
+    second: BloodFX_01_04
+  - first:
+      213: 1504876300006179652
+    second: BloodFX_01_05
+  - first:
+      213: -3713037414402428599
+    second: BloodFX_01_06
+  - first:
+      213: 5745292854990289494
+    second: BloodFX_01_07
+  - first:
+      213: -8607126123064455390
+    second: BloodFX_01_08
+  - first:
+      213: 2668791063745701877
+    second: BloodFX_01_09
+  - first:
+      213: -454012669889950901
+    second: BloodFX_01_10
+  - first:
+      213: -4670617870385813392
+    second: BloodFX_01_11
+  - first:
+      213: 3025095397458394918
+    second: BloodFX_01_12
+  - first:
+      213: -7679113028091203093
+    second: BloodFX_01_13
+  - first:
+      213: 563629146330053456
+    second: BloodFX_02_00
+  - first:
+      213: -3237434884123593818
+    second: BloodFX_02_01
+  - first:
+      213: 2154850304904708814
+    second: BloodFX_02_02
+  - first:
+      213: -3579733705920001935
+    second: BloodFX_02_03
+  - first:
+      213: -7086890319978564331
+    second: BloodFX_02_04
+  - first:
+      213: 1597018729703481170
+    second: BloodFX_02_05
+  - first:
+      213: 2846615528153889858
+    second: BloodFX_02_06
+  - first:
+      213: -4498707759047252389
+    second: BloodFX_02_07
+  - first:
+      213: -3103668899308450834
+    second: BloodFX_02_08
+  - first:
+      213: -1999700795434630660
+    second: BloodFX_02_09
+  - first:
+      213: -336031959090937132
+    second: BloodFX_02_10
+  - first:
+      213: 3555986490918334457
+    second: BloodFX_02_11
+  - first:
+      213: -3468165434758803560
+    second: BloodFX_02_12
+  - first:
+      213: -2037469624766672400
+    second: BloodFX_02_13
+  - first:
+      213: 5277754791167306659
+    second: BloodFX_03_00
+  - first:
+      213: 1895878396838381579
+    second: BloodFX_03_01
+  - first:
+      213: 9009730746446823526
+    second: BloodFX_03_02
+  - first:
+      213: 4112301844485294414
+    second: BloodFX_03_03
+  - first:
+      213: 6935022004768982493
+    second: BloodFX_03_04
+  - first:
+      213: -7019714499538893156
+    second: BloodFX_03_05
+  - first:
+      213: -1668171344937724212
+    second: BloodFX_03_06
+  - first:
+      213: -3729223478100078952
+    second: BloodFX_03_07
+  - first:
+      213: -6121333688030758788
+    second: BloodFX_03_08
+  - first:
+      213: 8767276067527979027
+    second: BloodFX_03_09
+  - first:
+      213: -1205946512725415067
+    second: BloodFX_03_10
+  - first:
+      213: -2241432490420737943
+    second: BloodFX_03_11
+  - first:
+      213: -7570241143984462212
+    second: BloodFX_03_12
+  - first:
+      213: 738051130095918401
+    second: BloodFX_03_13
+  - first:
+      213: 6033836156023094365
+    second: BloodFX_04_00
+  - first:
+      213: 7539271020618337034
+    second: BloodFX_04_01
+  - first:
+      213: -7770358884134400477
+    second: BloodFX_04_02
+  - first:
+      213: -1912620843345454946
+    second: BloodFX_04_03
+  - first:
+      213: 317798927322043274
+    second: BloodFX_04_04
+  - first:
+      213: 9173284143228287445
+    second: BloodFX_04_05
+  - first:
+      213: -6234450770969791939
+    second: BloodFX_04_06
+  - first:
+      213: 8619041808598324741
+    second: BloodFX_04_07
+  - first:
+      213: -7812060133169509314
+    second: BloodFX_04_08
+  - first:
+      213: -4111921974459534697
+    second: BloodFX_04_09
+  - first:
+      213: -1157699302511448389
+    second: BloodFX_04_10
+  - first:
+      213: -2255951479239635944
+    second: BloodFX_04_11
+  - first:
+      213: -1762685961449434382
+    second: BloodFX_04_12
+  - first:
+      213: 2195022911385027702
+    second: BloodFX_04_13
+  - first:
+      213: -451486354755985157
+    second: BloodFX_05_00
+  - first:
+      213: -3725764924643172497
+    second: BloodFX_05_01
+  - first:
+      213: -5666120042464746722
+    second: BloodFX_05_02
+  - first:
+      213: 1252670576165911430
+    second: BloodFX_05_03
+  - first:
+      213: 1664089697014477828
+    second: BloodFX_05_04
+  - first:
+      213: 3907312324520293767
+    second: BloodFX_05_05
+  - first:
+      213: 6648484952523333318
+    second: BloodFX_05_06
+  - first:
+      213: 5392020665711462349
+    second: BloodFX_05_07
+  - first:
+      213: -2517221929064870748
+    second: BloodFX_05_08
+  - first:
+      213: 3427823209801970470
+    second: BloodFX_05_09
+  - first:
+      213: 1893997280384246886
+    second: BloodFX_05_10
+  - first:
+      213: 6920763967937312060
+    second: BloodFX_05_11
+  - first:
+      213: 2524418839750361687
+    second: BloodFX_05_12
+  - first:
+      213: 3771584833199264548
+    second: BloodFX_05_13
+  - first:
+      213: -7485085570655361125
+    second: BloodFX_06_00
+  - first:
+      213: 3860243351859115063
+    second: BloodFX_06_01
+  - first:
+      213: 8108451397450888174
+    second: BloodFX_06_02
+  - first:
+      213: 5407963933377655103
+    second: BloodFX_06_03
+  - first:
+      213: 6631980202230679502
+    second: BloodFX_06_04
+  - first:
+      213: 5465576997002068501
+    second: BloodFX_06_05
+  - first:
+      213: 7650760607843606719
+    second: BloodFX_06_06
+  - first:
+      213: 2216906250258088969
+    second: BloodFX_06_07
+  - first:
+      213: 5815823989223773078
+    second: BloodFX_06_08
+  - first:
+      213: -3178806000355226252
+    second: BloodFX_06_09
+  - first:
+      213: -4212531147864177794
+    second: BloodFX_06_10
+  - first:
+      213: 5945465249012725453
+    second: BloodFX_06_11
+  - first:
+      213: -6490682086728246663
+    second: BloodFX_06_12
+  - first:
+      213: -2627488471409887741
+    second: BloodFX_06_13
+  - first:
+      213: -2262055186745991087
+    second: BloodFX_07_00
+  - first:
+      213: 3488917890639078575
+    second: BloodFX_07_01
+  - first:
+      213: -3732323590494850460
+    second: BloodFX_07_02
+  - first:
+      213: 8327567373792475933
+    second: BloodFX_07_03
+  - first:
+      213: -14806284593546176
+    second: BloodFX_07_04
+  - first:
+      213: -8377701022204159820
+    second: BloodFX_07_05
+  - first:
+      213: -8230446704792486350
+    second: BloodFX_07_06
+  - first:
+      213: -6820240092397751026
+    second: BloodFX_07_07
+  - first:
+      213: -4543208807782091955
+    second: BloodFX_07_08
+  - first:
+      213: -9030937635578890579
+    second: BloodFX_07_09
+  - first:
+      213: 3258806248861797342
+    second: BloodFX_07_10
+  - first:
+      213: 3506417640084925290
+    second: BloodFX_07_11
+  - first:
+      213: 5447056745372485868
+    second: BloodFX_07_12
+  - first:
+      213: 297892140949926514
+    second: BloodFX_07_13
+  - first:
+      213: -5336091388937667835
+    second: BloodFX_08_00
+  - first:
+      213: 6199853749645068837
+    second: BloodFX_08_01
+  - first:
+      213: 2261638608549272768
+    second: BloodFX_08_02
+  - first:
+      213: -1360346490716077866
+    second: BloodFX_08_03
+  - first:
+      213: 2210849860062491194
+    second: BloodFX_08_04
+  - first:
+      213: -7655678221381177781
+    second: BloodFX_08_05
+  - first:
+      213: -6093341984847756634
+    second: BloodFX_08_06
+  - first:
+      213: 4920760553867331017
+    second: BloodFX_08_07
+  - first:
+      213: -2108479973363752917
+    second: BloodFX_08_08
+  - first:
+      213: -155750454278374875
+    second: BloodFX_08_09
+  - first:
+      213: 7307000921845892262
+    second: BloodFX_08_10
+  - first:
+      213: -7716837870553749604
+    second: BloodFX_08_11
+  - first:
+      213: -24739462419177286
+    second: BloodFX_08_12
+  - first:
+      213: -6234616429360809572
+    second: BloodFX_08_13
+  - first:
+      213: 1397613515048674147
+    second: BloodFX_09_00
+  - first:
+      213: 5822383808041628227
+    second: BloodFX_09_01
+  - first:
+      213: -5095328741085646086
+    second: BloodFX_09_02
+  - first:
+      213: 7534039798368363036
+    second: BloodFX_09_03
+  - first:
+      213: -903882092746756724
+    second: BloodFX_09_04
+  - first:
+      213: 102841953243454141
+    second: BloodFX_09_05
+  - first:
+      213: 9130242117942259657
+    second: BloodFX_09_06
+  - first:
+      213: -4787789490724006126
+    second: BloodFX_09_07
+  - first:
+      213: 7198427413570210861
+    second: BloodFX_09_08
+  - first:
+      213: 8210222668164466309
+    second: BloodFX_09_09
+  - first:
+      213: -768546594583894580
+    second: BloodFX_09_10
+  - first:
+      213: -2653866445127236063
+    second: BloodFX_09_11
+  - first:
+      213: -789455131042166088
+    second: BloodFX_09_12
+  - first:
+      213: 7793374298691901716
+    second: BloodFX_09_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BloodFX_01_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 744
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e4abc00ccaf83860800000000000000
+      internalID: 7510028132733920484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_01_01
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 744
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 623953d5787db2650800000000000000
+      internalID: 6209293487644709670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_01_02
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 744
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cddb796ffae21190800000000000000
+      internalID: -7993068005921923645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_01_03
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 744
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c10c8d70ecccf71d0800000000000000
+      internalID: -3350734412473384932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_01_04
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 744
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7901440c9a220070800000000000000
+      internalID: 8071060331775986045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_01_05
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 744
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 443c5cc850562e410800000000000000
+      internalID: 1504876300006179652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_01_06
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 744
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 941fec4e424a87cc0800000000000000
+      internalID: -3713037414402428599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_01_07
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 744
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65a394869616bbf40800000000000000
+      internalID: 5745292854990289494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_01_08
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 744
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22f02c1c4685d8880800000000000000
+      internalID: -8607126123064455390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_01_09
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 744
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f7ac462553790520800000000000000
+      internalID: 2668791063745701877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_01_10
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 744
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4bcea7d1e503b9f0800000000000000
+      internalID: -454012669889950901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_01_11
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 744
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 078ef0afac1ae2fb0800000000000000
+      internalID: -4670617870385813392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_01_12
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 744
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62f3d218c3c4bf920800000000000000
+      internalID: 3025095397458394918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_01_13
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 744
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be1bc8af26f4e6590800000000000000
+      internalID: -7679113028091203093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_02_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 651
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05b3f0ce8b962d700800000000000000
+      internalID: 563629146330053456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_02_01
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 651
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a3fa5420225213d0800000000000000
+      internalID: -3237434884123593818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_02_02
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 651
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec2ccf77fe097ed10800000000000000
+      internalID: 2154850304904708814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_02_03
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 651
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1784524292b325ec0800000000000000
+      internalID: -3579733705920001935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_02_04
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 651
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 515f58b4dce46ad90800000000000000
+      internalID: -7086890319978564331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_02_05
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 651
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25f1f93c210c92610800000000000000
+      internalID: 1597018729703481170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_02_06
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 651
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c39b7adb5318720800000000000000
+      internalID: 2846615528153889858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_02_07
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 651
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b56e1b9d0216191c0800000000000000
+      internalID: -4498707759047252389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_02_08
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 651
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eebca4c749d8de4d0800000000000000
+      internalID: -3103668899308450834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_02_09
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 651
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf18d0fa8b2af34e0800000000000000
+      internalID: -1999700795434630660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_02_10
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 651
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d2c43da6bc265bf0800000000000000
+      internalID: -336031959090937132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_02_11
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 651
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ff66418fd6695130800000000000000
+      internalID: 3555986490918334457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_02_12
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 651
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89fc9e689e99edfc0800000000000000
+      internalID: -3468165434758803560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_02_13
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 651
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f15227db2479b3e0800000000000000
+      internalID: -2037469624766672400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_03_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 558
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aba423150a5e3940800000000000000
+      internalID: 5277754791167306659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_03_01
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 558
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0883ec6b538f4a10800000000000000
+      internalID: 1895878396838381579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_03_02
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 558
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 660c0e7d06ef80d70800000000000000
+      internalID: 9009730746446823526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_03_03
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 558
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e49cab95db4d11930800000000000000
+      internalID: 4112301844485294414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_03_04
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 558
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd5c5cf15c52e3060800000000000000
+      internalID: 6935022004768982493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_03_05
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 558
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c96435ecad6f49e90800000000000000
+      internalID: -7019714499538893156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_03_06
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 558
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc65088000779d8e0800000000000000
+      internalID: -1668171344937724212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_03_07
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 558
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89e4cc341032f3cc0800000000000000
+      internalID: -3729223478100078952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_03_08
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 558
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c787b456177ac0ba0800000000000000
+      internalID: -6121333688030758788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_03_09
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 558
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 310f9c4e12f9ba970800000000000000
+      internalID: 8767276067527979027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_03_10
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 558
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56b61ea390e934fe0800000000000000
+      internalID: -1205946512725415067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_03_11
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 558
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 968e37c8605d4e0e0800000000000000
+      internalID: -2241432490420737943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_03_12
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 558
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7662c4d9c911f690800000000000000
+      internalID: -7570241143984462212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_03_13
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 558
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14d517ba7951e3a00800000000000000
+      internalID: 738051130095918401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_04_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 465
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5c3aa8e30e7cb350800000000000000
+      internalID: 6033836156023094365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_04_01
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 465
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0b4a596c0fd0a860800000000000000
+      internalID: 7539271020618337034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_04_02
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 465
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32e4ed593c32a2490800000000000000
+      internalID: -7770358884134400477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_04_03
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 465
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e98d26af9710575e0800000000000000
+      internalID: -1912620843345454946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_04_04
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 465
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a83d70dc07c096400800000000000000
+      internalID: 317798927322043274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_04_05
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 465
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d978dc735d0e4f70800000000000000
+      internalID: 9173284143228287445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_04_06
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 465
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d327faa2e08ca79a0800000000000000
+      internalID: -6234450770969791939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_04_07
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 465
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5065eb9fbdcfc9770800000000000000
+      internalID: 8619041808598324741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_04_08
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 465
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3cc07ee2bcf59390800000000000000
+      internalID: -7812060133169509314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_04_09
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 465
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 792773800c48fe6c0800000000000000
+      internalID: -4111921974459534697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_04_10
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 465
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbe661d3e960fefe0800000000000000
+      internalID: -1157699302511448389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_04_11
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 465
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81c8769051041b0e0800000000000000
+      internalID: -2255951479239635944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_04_12
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 465
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f21d39057ea987e0800000000000000
+      internalID: -1762685961449434382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_04_13
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 465
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 674c2fa45b9467e10800000000000000
+      internalID: 2195022911385027702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_05_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 372
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf065db6d8ffbb9f0800000000000000
+      internalID: -451486354755985157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_05_01
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 372
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6f980e7a8c6b4cc0800000000000000
+      internalID: -3725764924643172497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_05_02
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 372
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e13ea2e77d5ed51b0800000000000000
+      internalID: -5666120042464746722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_05_03
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 372
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68bf3f88041626110800000000000000
+      internalID: 1252670576165911430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_05_04
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 372
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4047fe043c8081710800000000000000
+      internalID: 1664089697014477828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_05_05
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 372
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 785b9897bdf893630800000000000000
+      internalID: 3907312324520293767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_05_06
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 372
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cedea1d6d9244c50800000000000000
+      internalID: 6648484952523333318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_05_07
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 372
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc70c413a3e44da40800000000000000
+      internalID: 5392020665711462349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_05_08
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 372
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4acc3490ef7011dd0800000000000000
+      internalID: -2517221929064870748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_05_09
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 372
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 623f5154c03129f20800000000000000
+      internalID: 3427823209801970470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_05_10
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 372
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 664ebdedd74d84a10800000000000000
+      internalID: 1893997280384246886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_05_11
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 372
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c35f93b392e7b0060800000000000000
+      internalID: 6920763967937312060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_05_12
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 372
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 752cf9f4f89880320800000000000000
+      internalID: 2524418839750361687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_05_13
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 372
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 423d71f4c6c575430800000000000000
+      internalID: 3771584833199264548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_06_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 279
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b976fa7c452af1890800000000000000
+      internalID: -7485085570655361125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_06_01
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 279
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 734302640e6529530800000000000000
+      internalID: 3860243351859115063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_06_02
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 279
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee37497e591078070800000000000000
+      internalID: 8108451397450888174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_06_03
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 279
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3179177b82fc0b40800000000000000
+      internalID: 5407963933377655103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_06_04
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 279
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec7026f2bd6890c50800000000000000
+      internalID: 6631980202230679502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_06_05
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 279
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 512cad62251a9db40800000000000000
+      internalID: 5465576997002068501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_06_06
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 279
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb0e114cc36fc2a60800000000000000
+      internalID: 7650760607843606719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_06_07
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 279
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9040afa2d7804ce10800000000000000
+      internalID: 2216906250258088969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_06_08
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 279
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 693d0e9ca15f5b050800000000000000
+      internalID: 5815823989223773078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_06_09
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 279
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47d42f2e8cc92e3d0800000000000000
+      internalID: -3178806000355226252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_06_10
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 279
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e73894e6d351a85c0800000000000000
+      internalID: -4212531147864177794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_06_11
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 279
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc635dfb429828250800000000000000
+      internalID: 5945465249012725453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_06_12
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 279
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97a529ef7077ce5a0800000000000000
+      internalID: -6490682086728246663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_06_13
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 279
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 306fd220829498bd0800000000000000
+      internalID: -2627488471409887741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_07_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 186
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 150eca3eac09b90e0800000000000000
+      internalID: -2262055186745991087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_07_01
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 186
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa42c0226502b6030800000000000000
+      internalID: 3488917890639078575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_07_02
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 186
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4627eb9187f143cc0800000000000000
+      internalID: -3732323590494850460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_07_03
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 186
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1b7806b766719370800000000000000
+      internalID: 8327567373792475933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_07_04
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 186
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04cbb5a33c56bcff0800000000000000
+      internalID: -14806284593546176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_07_05
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 186
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b81819ae4d6cbb80800000000000000
+      internalID: -8377701022204159820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_07_06
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 186
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23e3f0a245497cd80800000000000000
+      internalID: -8230446704792486350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_07_07
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 186
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0531c965c3a951a0800000000000000
+      internalID: -6820240092397751026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_07_08
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 186
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d43f8b709a743f0c0800000000000000
+      internalID: -4543208807782091955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_07_09
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 186
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da63d92811aaba280800000000000000
+      internalID: -9030937635578890579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_07_10
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 186
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edb0b37740b993d20800000000000000
+      internalID: 3258806248861797342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_07_11
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 186
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6bec6f044c49a030800000000000000
+      internalID: 3506417640084925290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_07_12
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 186
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce8825b0045d79b40800000000000000
+      internalID: 5447056745372485868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_07_13
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 186
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27273bae253522400800000000000000
+      internalID: 297892140949926514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_08_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 93
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50b7951572562f5b0800000000000000
+      internalID: -5336091388937667835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_08_01
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 93
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ac7f6132e4a0650800000000000000
+      internalID: 6199853749645068837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_08_02
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 93
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cc53e0f454f26f10800000000000000
+      internalID: 2261638608549272768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_08_03
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 93
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d04b69f2141f1de0800000000000000
+      internalID: -1360346490716077866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_08_04
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 93
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a323fb0fb348eae10800000000000000
+      internalID: 2210849860062491194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_08_05
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 93
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4e61eb183191c590800000000000000
+      internalID: -7655678221381177781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_08_06
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 93
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a20d2aafb9107ba0800000000000000
+      internalID: -6093341984847756634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_08_07
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 93
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c5440607ad0a4440800000000000000
+      internalID: 4920760553867331017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_08_08
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 93
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b20e0aba2ac2db2e0800000000000000
+      internalID: -2108479973363752917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_08_09
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 93
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ab12b79c9a6ddf0800000000000000
+      internalID: -155750454278374875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_08_10
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 93
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a48310df9ea76560800000000000000
+      internalID: 7307000921845892262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_08_11
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 93
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c97ac50a7d848e490800000000000000
+      internalID: -7716837870553749604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_08_12
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 93
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab0229a079b18aff0800000000000000
+      internalID: -24739462419177286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_08_13
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 93
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c997221d3613a79a0800000000000000
+      internalID: -6234616429360809572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_09_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 363e2c94612556310800000000000000
+      internalID: 1397613515048674147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_09_01
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 0
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 342be40a9334dc050800000000000000
+      internalID: 5822383808041628227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_09_02
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 0
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af270c59181c949b0800000000000000
+      internalID: -5095328741085646086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_09_03
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 0
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c12e66197494e8860800000000000000
+      internalID: 7534039798368363036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_09_04
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 0
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8d2efe8604c473f0800000000000000
+      internalID: -903882092746756724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_09_05
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 0
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dba551b263e5d6100800000000000000
+      internalID: 102841953243454141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_09_06
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 0
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cf224905d225be70800000000000000
+      internalID: 9130242117942259657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_09_07
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 0
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2171c0233da5e8db0800000000000000
+      internalID: -4787789490724006126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_09_08
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 0
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2c494ff793f5e360800000000000000
+      internalID: 7198427413570210861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_09_09
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 0
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5868dce540290f170800000000000000
+      internalID: 8210222668164466309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_09_10
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 0
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc5ad74b1f29555f0800000000000000
+      internalID: -768546594583894580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_09_11
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 0
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 126ccd867829b2bd0800000000000000
+      internalID: -2653866445127236063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_09_12
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 0
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ba4f14bdba4b05f0800000000000000
+      internalID: -789455131042166088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodFX_09_13
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 0
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 419903332a0a72c60800000000000000
+      internalID: 7793374298691901716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BloodFX_01_00: 7510028132733920484
+      BloodFX_01_01: 6209293487644709670
+      BloodFX_01_02: -7993068005921923645
+      BloodFX_01_03: -3350734412473384932
+      BloodFX_01_04: 8071060331775986045
+      BloodFX_01_05: 1504876300006179652
+      BloodFX_01_06: -3713037414402428599
+      BloodFX_01_07: 5745292854990289494
+      BloodFX_01_08: -8607126123064455390
+      BloodFX_01_09: 2668791063745701877
+      BloodFX_01_10: -454012669889950901
+      BloodFX_01_11: -4670617870385813392
+      BloodFX_01_12: 3025095397458394918
+      BloodFX_01_13: -7679113028091203093
+      BloodFX_02_00: 563629146330053456
+      BloodFX_02_01: -3237434884123593818
+      BloodFX_02_02: 2154850304904708814
+      BloodFX_02_03: -3579733705920001935
+      BloodFX_02_04: -7086890319978564331
+      BloodFX_02_05: 1597018729703481170
+      BloodFX_02_06: 2846615528153889858
+      BloodFX_02_07: -4498707759047252389
+      BloodFX_02_08: -3103668899308450834
+      BloodFX_02_09: -1999700795434630660
+      BloodFX_02_10: -336031959090937132
+      BloodFX_02_11: 3555986490918334457
+      BloodFX_02_12: -3468165434758803560
+      BloodFX_02_13: -2037469624766672400
+      BloodFX_03_00: 5277754791167306659
+      BloodFX_03_01: 1895878396838381579
+      BloodFX_03_02: 9009730746446823526
+      BloodFX_03_03: 4112301844485294414
+      BloodFX_03_04: 6935022004768982493
+      BloodFX_03_05: -7019714499538893156
+      BloodFX_03_06: -1668171344937724212
+      BloodFX_03_07: -3729223478100078952
+      BloodFX_03_08: -6121333688030758788
+      BloodFX_03_09: 8767276067527979027
+      BloodFX_03_10: -1205946512725415067
+      BloodFX_03_11: -2241432490420737943
+      BloodFX_03_12: -7570241143984462212
+      BloodFX_03_13: 738051130095918401
+      BloodFX_04_00: 6033836156023094365
+      BloodFX_04_01: 7539271020618337034
+      BloodFX_04_02: -7770358884134400477
+      BloodFX_04_03: -1912620843345454946
+      BloodFX_04_04: 317798927322043274
+      BloodFX_04_05: 9173284143228287445
+      BloodFX_04_06: -6234450770969791939
+      BloodFX_04_07: 8619041808598324741
+      BloodFX_04_08: -7812060133169509314
+      BloodFX_04_09: -4111921974459534697
+      BloodFX_04_10: -1157699302511448389
+      BloodFX_04_11: -2255951479239635944
+      BloodFX_04_12: -1762685961449434382
+      BloodFX_04_13: 2195022911385027702
+      BloodFX_05_00: -451486354755985157
+      BloodFX_05_01: -3725764924643172497
+      BloodFX_05_02: -5666120042464746722
+      BloodFX_05_03: 1252670576165911430
+      BloodFX_05_04: 1664089697014477828
+      BloodFX_05_05: 3907312324520293767
+      BloodFX_05_06: 6648484952523333318
+      BloodFX_05_07: 5392020665711462349
+      BloodFX_05_08: -2517221929064870748
+      BloodFX_05_09: 3427823209801970470
+      BloodFX_05_10: 1893997280384246886
+      BloodFX_05_11: 6920763967937312060
+      BloodFX_05_12: 2524418839750361687
+      BloodFX_05_13: 3771584833199264548
+      BloodFX_06_00: -7485085570655361125
+      BloodFX_06_01: 3860243351859115063
+      BloodFX_06_02: 8108451397450888174
+      BloodFX_06_03: 5407963933377655103
+      BloodFX_06_04: 6631980202230679502
+      BloodFX_06_05: 5465576997002068501
+      BloodFX_06_06: 7650760607843606719
+      BloodFX_06_07: 2216906250258088969
+      BloodFX_06_08: 5815823989223773078
+      BloodFX_06_09: -3178806000355226252
+      BloodFX_06_10: -4212531147864177794
+      BloodFX_06_11: 5945465249012725453
+      BloodFX_06_12: -6490682086728246663
+      BloodFX_06_13: -2627488471409887741
+      BloodFX_07_00: -2262055186745991087
+      BloodFX_07_01: 3488917890639078575
+      BloodFX_07_02: -3732323590494850460
+      BloodFX_07_03: 8327567373792475933
+      BloodFX_07_04: -14806284593546176
+      BloodFX_07_05: -8377701022204159820
+      BloodFX_07_06: -8230446704792486350
+      BloodFX_07_07: -6820240092397751026
+      BloodFX_07_08: -4543208807782091955
+      BloodFX_07_09: -9030937635578890579
+      BloodFX_07_10: 3258806248861797342
+      BloodFX_07_11: 3506417640084925290
+      BloodFX_07_12: 5447056745372485868
+      BloodFX_07_13: 297892140949926514
+      BloodFX_08_00: -5336091388937667835
+      BloodFX_08_01: 6199853749645068837
+      BloodFX_08_02: 2261638608549272768
+      BloodFX_08_03: -1360346490716077866
+      BloodFX_08_04: 2210849860062491194
+      BloodFX_08_05: -7655678221381177781
+      BloodFX_08_06: -6093341984847756634
+      BloodFX_08_07: 4920760553867331017
+      BloodFX_08_08: -2108479973363752917
+      BloodFX_08_09: -155750454278374875
+      BloodFX_08_10: 7307000921845892262
+      BloodFX_08_11: -7716837870553749604
+      BloodFX_08_12: -24739462419177286
+      BloodFX_08_13: -6234616429360809572
+      BloodFX_09_00: 1397613515048674147
+      BloodFX_09_01: 5822383808041628227
+      BloodFX_09_02: -5095328741085646086
+      BloodFX_09_03: 7534039798368363036
+      BloodFX_09_04: -903882092746756724
+      BloodFX_09_05: 102841953243454141
+      BloodFX_09_06: 9130242117942259657
+      BloodFX_09_07: -4787789490724006126
+      BloodFX_09_08: 7198427413570210861
+      BloodFX_09_09: 8210222668164466309
+      BloodFX_09_10: -768546594583894580
+      BloodFX_09_11: -2653866445127236063
+      BloodFX_09_12: -789455131042166088
+      BloodFX_09_13: 7793374298691901716
+      VFX Blood Batch 1_SpriteSheetRows_0: -1959932105477534136
+      VFX Blood Batch 1_SpriteSheetRows_1: 5119526709265374232
+      VFX Blood Batch 1_SpriteSheetRows_10: 6156635863913725095
+      VFX Blood Batch 1_SpriteSheetRows_100: -7630919385753839887
+      VFX Blood Batch 1_SpriteSheetRows_101: -8010344705671210824
+      VFX Blood Batch 1_SpriteSheetRows_102: -7887442679291733367
+      VFX Blood Batch 1_SpriteSheetRows_103: 4066294170487846566
+      VFX Blood Batch 1_SpriteSheetRows_104: 5373230067932390127
+      VFX Blood Batch 1_SpriteSheetRows_105: -3426899141855526409
+      VFX Blood Batch 1_SpriteSheetRows_106: -4094471077440307792
+      VFX Blood Batch 1_SpriteSheetRows_107: -5761507842148224075
+      VFX Blood Batch 1_SpriteSheetRows_108: 5932584893240112987
+      VFX Blood Batch 1_SpriteSheetRows_109: -1204270127545957201
+      VFX Blood Batch 1_SpriteSheetRows_11: -6908787140113025975
+      VFX Blood Batch 1_SpriteSheetRows_110: 8106884219318239467
+      VFX Blood Batch 1_SpriteSheetRows_111: 1951160092328518039
+      VFX Blood Batch 1_SpriteSheetRows_112: -1736979361444180620
+      VFX Blood Batch 1_SpriteSheetRows_113: 5946054569334365223
+      VFX Blood Batch 1_SpriteSheetRows_114: -2595356538053624799
+      VFX Blood Batch 1_SpriteSheetRows_115: 5569362093963666768
+      VFX Blood Batch 1_SpriteSheetRows_116: 2496324668959315083
+      VFX Blood Batch 1_SpriteSheetRows_117: 9205438821997512774
+      VFX Blood Batch 1_SpriteSheetRows_118: -4025481700158036197
+      VFX Blood Batch 1_SpriteSheetRows_119: -1747975565878186345
+      VFX Blood Batch 1_SpriteSheetRows_12: -5401282094391123124
+      VFX Blood Batch 1_SpriteSheetRows_120: 3962632972765388995
+      VFX Blood Batch 1_SpriteSheetRows_121: 1540679051546913823
+      VFX Blood Batch 1_SpriteSheetRows_122: -2952995634267287516
+      VFX Blood Batch 1_SpriteSheetRows_123: 2513163384444985745
+      VFX Blood Batch 1_SpriteSheetRows_124: -3527894686156602124
+      VFX Blood Batch 1_SpriteSheetRows_125: 865904098662162945
+      VFX Blood Batch 1_SpriteSheetRows_126: 970300105702832382
+      VFX Blood Batch 1_SpriteSheetRows_127: 5813428954502149096
+      VFX Blood Batch 1_SpriteSheetRows_128: 8645808286332331595
+      VFX Blood Batch 1_SpriteSheetRows_129: 2694653041449392653
+      VFX Blood Batch 1_SpriteSheetRows_13: 4941617900347305555
+      VFX Blood Batch 1_SpriteSheetRows_130: 6382625344063058413
+      VFX Blood Batch 1_SpriteSheetRows_131: 617416150702051109
+      VFX Blood Batch 1_SpriteSheetRows_132: 1464140351241342590
+      VFX Blood Batch 1_SpriteSheetRows_133: 3354622497156180550
+      VFX Blood Batch 1_SpriteSheetRows_134: 2841048583132639621
+      VFX Blood Batch 1_SpriteSheetRows_135: -8293439754733492993
+      VFX Blood Batch 1_SpriteSheetRows_136: 8978117596640588820
+      VFX Blood Batch 1_SpriteSheetRows_137: 7471838240077815791
+      VFX Blood Batch 1_SpriteSheetRows_138: 7120119092030618926
+      VFX Blood Batch 1_SpriteSheetRows_139: 1037302563709798224
+      VFX Blood Batch 1_SpriteSheetRows_14: 4788200493204098348
+      VFX Blood Batch 1_SpriteSheetRows_140: 1806989126211327043
+      VFX Blood Batch 1_SpriteSheetRows_141: -7022145431754908368
+      VFX Blood Batch 1_SpriteSheetRows_142: -8776108128540947312
+      VFX Blood Batch 1_SpriteSheetRows_143: 1004662453041072863
+      VFX Blood Batch 1_SpriteSheetRows_144: -412657255919266972
+      VFX Blood Batch 1_SpriteSheetRows_145: 4489953634200546779
+      VFX Blood Batch 1_SpriteSheetRows_146: 5430677555247573490
+      VFX Blood Batch 1_SpriteSheetRows_147: -361355704879296839
+      VFX Blood Batch 1_SpriteSheetRows_148: 8762800407640291594
+      VFX Blood Batch 1_SpriteSheetRows_149: 8618352490673532681
+      VFX Blood Batch 1_SpriteSheetRows_15: 4420132640698039878
+      VFX Blood Batch 1_SpriteSheetRows_150: -4606905622122404737
+      VFX Blood Batch 1_SpriteSheetRows_151: -7037798313459085720
+      VFX Blood Batch 1_SpriteSheetRows_152: 5036890401077597696
+      VFX Blood Batch 1_SpriteSheetRows_153: -6733701152104650082
+      VFX Blood Batch 1_SpriteSheetRows_154: 397112789408358687
+      VFX Blood Batch 1_SpriteSheetRows_155: -6791122602352524831
+      VFX Blood Batch 1_SpriteSheetRows_156: -3093351031238371048
+      VFX Blood Batch 1_SpriteSheetRows_157: -3216169603169179071
+      VFX Blood Batch 1_SpriteSheetRows_158: -433347910369844423
+      VFX Blood Batch 1_SpriteSheetRows_159: -5191312561671797106
+      VFX Blood Batch 1_SpriteSheetRows_16: 6089484330672872665
+      VFX Blood Batch 1_SpriteSheetRows_160: 1720323802219618599
+      VFX Blood Batch 1_SpriteSheetRows_161: 1569674623543941095
+      VFX Blood Batch 1_SpriteSheetRows_162: 254346312737364878
+      VFX Blood Batch 1_SpriteSheetRows_163: 6954893035811710447
+      VFX Blood Batch 1_SpriteSheetRows_164: 9210843166581831686
+      VFX Blood Batch 1_SpriteSheetRows_165: -8934625461033564206
+      VFX Blood Batch 1_SpriteSheetRows_166: 717341158988200886
+      VFX Blood Batch 1_SpriteSheetRows_167: -7617299240101424260
+      VFX Blood Batch 1_SpriteSheetRows_168: 8757620127267603666
+      VFX Blood Batch 1_SpriteSheetRows_169: -614077749390986993
+      VFX Blood Batch 1_SpriteSheetRows_17: 5625362408356528157
+      VFX Blood Batch 1_SpriteSheetRows_170: 5750381812585786543
+      VFX Blood Batch 1_SpriteSheetRows_171: 3959962412583861093
+      VFX Blood Batch 1_SpriteSheetRows_172: -6074884540471522949
+      VFX Blood Batch 1_SpriteSheetRows_173: -3464094255746990870
+      VFX Blood Batch 1_SpriteSheetRows_174: -8824315269629886799
+      VFX Blood Batch 1_SpriteSheetRows_175: 4197081721821386644
+      VFX Blood Batch 1_SpriteSheetRows_176: 1153570491653394870
+      VFX Blood Batch 1_SpriteSheetRows_177: -1839852154506819961
+      VFX Blood Batch 1_SpriteSheetRows_178: 2302815667182047788
+      VFX Blood Batch 1_SpriteSheetRows_179: -2847039781867558410
+      VFX Blood Batch 1_SpriteSheetRows_18: -8927036600105585341
+      VFX Blood Batch 1_SpriteSheetRows_180: 3579251138595128605
+      VFX Blood Batch 1_SpriteSheetRows_181: -6414277241180463162
+      VFX Blood Batch 1_SpriteSheetRows_182: -2049859463745100191
+      VFX Blood Batch 1_SpriteSheetRows_183: -3908432805401398618
+      VFX Blood Batch 1_SpriteSheetRows_184: 2131270289988674669
+      VFX Blood Batch 1_SpriteSheetRows_185: 2800376423552093243
+      VFX Blood Batch 1_SpriteSheetRows_186: -4474468382242005697
+      VFX Blood Batch 1_SpriteSheetRows_187: -8858742017353666633
+      VFX Blood Batch 1_SpriteSheetRows_188: 5438071909478475012
+      VFX Blood Batch 1_SpriteSheetRows_189: -6075553409165203472
+      VFX Blood Batch 1_SpriteSheetRows_19: 1747240882929068662
+      VFX Blood Batch 1_SpriteSheetRows_190: -3618641748428503549
+      VFX Blood Batch 1_SpriteSheetRows_191: 4562946782292226305
+      VFX Blood Batch 1_SpriteSheetRows_192: 2271781657910391079
+      VFX Blood Batch 1_SpriteSheetRows_193: 3792924241053078431
+      VFX Blood Batch 1_SpriteSheetRows_194: -1997977254273699545
+      VFX Blood Batch 1_SpriteSheetRows_195: -4499641435044925641
+      VFX Blood Batch 1_SpriteSheetRows_196: -1027036559895457869
+      VFX Blood Batch 1_SpriteSheetRows_197: 883675349261339899
+      VFX Blood Batch 1_SpriteSheetRows_198: -2333894046710678734
+      VFX Blood Batch 1_SpriteSheetRows_199: -1958979879734960002
+      VFX Blood Batch 1_SpriteSheetRows_2: 8024013715100249398
+      VFX Blood Batch 1_SpriteSheetRows_20: 372489746111827956
+      VFX Blood Batch 1_SpriteSheetRows_200: 1163691506653112697
+      VFX Blood Batch 1_SpriteSheetRows_201: 5196336470942537736
+      VFX Blood Batch 1_SpriteSheetRows_202: -8749903120479982278
+      VFX Blood Batch 1_SpriteSheetRows_203: 7517089167992553981
+      VFX Blood Batch 1_SpriteSheetRows_204: -1247616288308941843
+      VFX Blood Batch 1_SpriteSheetRows_205: -7233752686960766042
+      VFX Blood Batch 1_SpriteSheetRows_206: 5480563064886941052
+      VFX Blood Batch 1_SpriteSheetRows_207: -6072494058817170828
+      VFX Blood Batch 1_SpriteSheetRows_208: -5168723641069145923
+      VFX Blood Batch 1_SpriteSheetRows_209: -1954210126461086974
+      VFX Blood Batch 1_SpriteSheetRows_21: -4806899947044061264
+      VFX Blood Batch 1_SpriteSheetRows_210: 7023785196165493780
+      VFX Blood Batch 1_SpriteSheetRows_211: -694987813937039266
+      VFX Blood Batch 1_SpriteSheetRows_212: 4389355358813460308
+      VFX Blood Batch 1_SpriteSheetRows_213: -2128214787666639311
+      VFX Blood Batch 1_SpriteSheetRows_214: 3713307956484993213
+      VFX Blood Batch 1_SpriteSheetRows_215: 6076280567601803071
+      VFX Blood Batch 1_SpriteSheetRows_216: 8456020097594277596
+      VFX Blood Batch 1_SpriteSheetRows_217: 7718396129119908211
+      VFX Blood Batch 1_SpriteSheetRows_218: -4144437506582213078
+      VFX Blood Batch 1_SpriteSheetRows_219: -1376882571041023780
+      VFX Blood Batch 1_SpriteSheetRows_22: -5945654843935241223
+      VFX Blood Batch 1_SpriteSheetRows_220: -3016987155690016519
+      VFX Blood Batch 1_SpriteSheetRows_221: 6723052096846609183
+      VFX Blood Batch 1_SpriteSheetRows_222: -4778001600881710455
+      VFX Blood Batch 1_SpriteSheetRows_223: 8007337600380040430
+      VFX Blood Batch 1_SpriteSheetRows_224: -5184825148266424033
+      VFX Blood Batch 1_SpriteSheetRows_225: 437271079080648819
+      VFX Blood Batch 1_SpriteSheetRows_226: -5593388124212886362
+      VFX Blood Batch 1_SpriteSheetRows_227: -1110843522529208293
+      VFX Blood Batch 1_SpriteSheetRows_228: 3132210197501042655
+      VFX Blood Batch 1_SpriteSheetRows_229: 6773345067646262166
+      VFX Blood Batch 1_SpriteSheetRows_23: 1460853884292713583
+      VFX Blood Batch 1_SpriteSheetRows_230: 4444240916480849605
+      VFX Blood Batch 1_SpriteSheetRows_231: -364969635275667597
+      VFX Blood Batch 1_SpriteSheetRows_232: 6905695433873142106
+      VFX Blood Batch 1_SpriteSheetRows_233: 3029689247895743208
+      VFX Blood Batch 1_SpriteSheetRows_234: -7393266711922257544
+      VFX Blood Batch 1_SpriteSheetRows_235: 8502687498353026530
+      VFX Blood Batch 1_SpriteSheetRows_236: -1663438910724504419
+      VFX Blood Batch 1_SpriteSheetRows_237: -738619034204994122
+      VFX Blood Batch 1_SpriteSheetRows_238: -6260662703753849162
+      VFX Blood Batch 1_SpriteSheetRows_239: -4997160991491574480
+      VFX Blood Batch 1_SpriteSheetRows_24: -2252888917169159377
+      VFX Blood Batch 1_SpriteSheetRows_240: -7613308485065356626
+      VFX Blood Batch 1_SpriteSheetRows_241: -5503195587668027396
+      VFX Blood Batch 1_SpriteSheetRows_242: 6232503642806509689
+      VFX Blood Batch 1_SpriteSheetRows_243: 4492873577456713400
+      VFX Blood Batch 1_SpriteSheetRows_244: 392307126183537321
+      VFX Blood Batch 1_SpriteSheetRows_245: 7697117108574066311
+      VFX Blood Batch 1_SpriteSheetRows_246: 8231206357687460565
+      VFX Blood Batch 1_SpriteSheetRows_247: 1697307564525538381
+      VFX Blood Batch 1_SpriteSheetRows_248: 4468512275574997755
+      VFX Blood Batch 1_SpriteSheetRows_249: 119626915365490758
+      VFX Blood Batch 1_SpriteSheetRows_25: -7027292464024631932
+      VFX Blood Batch 1_SpriteSheetRows_250: -7128583556671071652
+      VFX Blood Batch 1_SpriteSheetRows_251: 6476330552738961205
+      VFX Blood Batch 1_SpriteSheetRows_26: 344777183083030406
+      VFX Blood Batch 1_SpriteSheetRows_27: -2478473844887690578
+      VFX Blood Batch 1_SpriteSheetRows_28: -2135131802371577086
+      VFX Blood Batch 1_SpriteSheetRows_29: -1994602804751768889
+      VFX Blood Batch 1_SpriteSheetRows_3: -2858789940646292134
+      VFX Blood Batch 1_SpriteSheetRows_30: 434590475233130204
+      VFX Blood Batch 1_SpriteSheetRows_31: -5158940702570354430
+      VFX Blood Batch 1_SpriteSheetRows_32: -6019165317776073056
+      VFX Blood Batch 1_SpriteSheetRows_33: -5698630515957254899
+      VFX Blood Batch 1_SpriteSheetRows_34: 7049087816227311548
+      VFX Blood Batch 1_SpriteSheetRows_35: -7285790387247314991
+      VFX Blood Batch 1_SpriteSheetRows_36: 6079625380562049607
+      VFX Blood Batch 1_SpriteSheetRows_37: -9069338806042036484
+      VFX Blood Batch 1_SpriteSheetRows_38: 1091897255564052221
+      VFX Blood Batch 1_SpriteSheetRows_39: -257553977612827988
+      VFX Blood Batch 1_SpriteSheetRows_4: 3881749180910782322
+      VFX Blood Batch 1_SpriteSheetRows_40: -8900487094085221180
+      VFX Blood Batch 1_SpriteSheetRows_41: 8175056744404973115
+      VFX Blood Batch 1_SpriteSheetRows_42: 3461917942008904944
+      VFX Blood Batch 1_SpriteSheetRows_43: -1420398172637669971
+      VFX Blood Batch 1_SpriteSheetRows_44: 3480619495211795806
+      VFX Blood Batch 1_SpriteSheetRows_45: -6306438445712401117
+      VFX Blood Batch 1_SpriteSheetRows_46: -6212743717253766279
+      VFX Blood Batch 1_SpriteSheetRows_47: -4036136502260257185
+      VFX Blood Batch 1_SpriteSheetRows_48: 1574162425093623491
+      VFX Blood Batch 1_SpriteSheetRows_49: 8978433920964968448
+      VFX Blood Batch 1_SpriteSheetRows_5: 6639431907126744004
+      VFX Blood Batch 1_SpriteSheetRows_50: 8934662342127837796
+      VFX Blood Batch 1_SpriteSheetRows_51: -3815753658840611711
+      VFX Blood Batch 1_SpriteSheetRows_52: -6854313268741481811
+      VFX Blood Batch 1_SpriteSheetRows_53: -7951597293893524483
+      VFX Blood Batch 1_SpriteSheetRows_54: 3102168667756761570
+      VFX Blood Batch 1_SpriteSheetRows_55: 2462069325387305942
+      VFX Blood Batch 1_SpriteSheetRows_56: -321559642197419974
+      VFX Blood Batch 1_SpriteSheetRows_57: 5253440431446349531
+      VFX Blood Batch 1_SpriteSheetRows_58: -7385698670762211103
+      VFX Blood Batch 1_SpriteSheetRows_59: 1159988344523806896
+      VFX Blood Batch 1_SpriteSheetRows_6: -7695413467188266193
+      VFX Blood Batch 1_SpriteSheetRows_60: 1707286468519880689
+      VFX Blood Batch 1_SpriteSheetRows_61: 6713438530369780142
+      VFX Blood Batch 1_SpriteSheetRows_62: -295185419764241985
+      VFX Blood Batch 1_SpriteSheetRows_63: 4327586591310077545
+      VFX Blood Batch 1_SpriteSheetRows_64: 7122973003222919928
+      VFX Blood Batch 1_SpriteSheetRows_65: 7075960515415359394
+      VFX Blood Batch 1_SpriteSheetRows_66: -7985910789941950293
+      VFX Blood Batch 1_SpriteSheetRows_67: 3299624047862227122
+      VFX Blood Batch 1_SpriteSheetRows_68: -2207671464561229859
+      VFX Blood Batch 1_SpriteSheetRows_69: -1921457267962368374
+      VFX Blood Batch 1_SpriteSheetRows_7: 5737800824159035854
+      VFX Blood Batch 1_SpriteSheetRows_70: -7630129550342789065
+      VFX Blood Batch 1_SpriteSheetRows_71: -2215358096267427268
+      VFX Blood Batch 1_SpriteSheetRows_72: 786646900367310229
+      VFX Blood Batch 1_SpriteSheetRows_73: 6291087223109571182
+      VFX Blood Batch 1_SpriteSheetRows_74: -4818533645288996109
+      VFX Blood Batch 1_SpriteSheetRows_75: 6417569302303534689
+      VFX Blood Batch 1_SpriteSheetRows_76: -2822246551078418181
+      VFX Blood Batch 1_SpriteSheetRows_77: -1602706238447776912
+      VFX Blood Batch 1_SpriteSheetRows_78: -6005474069546058232
+      VFX Blood Batch 1_SpriteSheetRows_79: -6661675689092195237
+      VFX Blood Batch 1_SpriteSheetRows_8: 3985162959570956122
+      VFX Blood Batch 1_SpriteSheetRows_80: 41954101101611898
+      VFX Blood Batch 1_SpriteSheetRows_81: 8544759682262837720
+      VFX Blood Batch 1_SpriteSheetRows_82: 2473929445263560786
+      VFX Blood Batch 1_SpriteSheetRows_83: -8808189958531815785
+      VFX Blood Batch 1_SpriteSheetRows_84: -483294656263932213
+      VFX Blood Batch 1_SpriteSheetRows_85: -1635047036889697777
+      VFX Blood Batch 1_SpriteSheetRows_86: 7880811807910459914
+      VFX Blood Batch 1_SpriteSheetRows_87: 491287513427045418
+      VFX Blood Batch 1_SpriteSheetRows_88: 2319514338783076782
+      VFX Blood Batch 1_SpriteSheetRows_89: -5880569461995236966
+      VFX Blood Batch 1_SpriteSheetRows_9: 3858102749642391034
+      VFX Blood Batch 1_SpriteSheetRows_90: 2342399077056822290
+      VFX Blood Batch 1_SpriteSheetRows_91: -6000114392513201347
+      VFX Blood Batch 1_SpriteSheetRows_92: 3823290642537707437
+      VFX Blood Batch 1_SpriteSheetRows_93: 4028144131570913906
+      VFX Blood Batch 1_SpriteSheetRows_94: -1590398809886349631
+      VFX Blood Batch 1_SpriteSheetRows_95: -8645666346684630982
+      VFX Blood Batch 1_SpriteSheetRows_96: -2805655322643421601
+      VFX Blood Batch 1_SpriteSheetRows_97: 221278633247681404
+      VFX Blood Batch 1_SpriteSheetRows_98: 3661756480342997566
+      VFX Blood Batch 1_SpriteSheetRows_99: 5661539877901272571
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

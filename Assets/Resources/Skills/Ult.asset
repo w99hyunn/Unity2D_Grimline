@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91f7dce1c0e34c7d9f8a6b5d4c3e2a10, type: 3}
+  m_Name: Ult
+  m_EditorClassIdentifier: 
+  inputAction: 1
+  canStartFromIdle: 1
+  chainFromSkills: []
+  requiredContext: 12
+  animationTriggerName: Attack2
+  animationStateName: Base Layer.Attack2
+  chainStartTime: 0.75
+  useAttackMovement: 0
+  cooldownSeconds: 10
+  showInCooldownUI: 1
+  cooldownDisplayOrder: 2
+  damage: 5
+  effect:
+    prefab: {fileID: 100000, guid: 9c4e2b7a1f8d4635b0a9c6d3e5f14782, type: 3}
+    anchorId: skill
+    sortingOrderOffset: 0
+    useFacingDirection: 1
+    cameraShakeStepCount: 5
+    soundClip: {fileID: 8300000, guid: 0365e75d968488d44b95042289d0d22b, type: 3}
